@@ -1,40 +1,54 @@
-# Rentness — House Rental & Property Listing Website
 
-A responsive rental listing website built with HTML, CSS, JavaScript, Node.js and Express.js.
+# Rentness – House Rental Platform
+
+A MERN Stack House Rental and Property Listing Web Application.
+
+## Technologies Used
+
+- MongoDB – Database
+- Express.js – Backend Framework
+- React.js – Frontend Library
+- Node.js – Runtime Environment
+- CSS – Styling
 
 ## Features
-- Responsive landing page and property cards
-- Search by location, property type and maximum monthly rent
-- Filter by minimum bedrooms and sort by rent/area
-- Property detail modal and enquiry form
-- Save favourites in browser localStorage
-- Add a property listing through a form
-- Express REST API for properties and enquiries
 
-## Requirements
-- Node.js (LTS version recommended)
-- Internet connection for Google Fonts and remote property photos
+- View available rental properties
+- Search properties by title and location
+- View property details
+- Save favourite properties
+- Add new rental properties
+- Submit property enquiries
+- Store property and enquiry data in MongoDB
 
-## Run on Windows
-1. Extract `rentness-website.zip`.
-2. Open the `rentness-website` folder in VS Code.
-3. Open Terminal > New Terminal.
-4. Run `npm install`.
-5. Run `npm start`.
-6. Open `http://localhost:3000` in your browser.
+## Project Structure
 
-If `npm` is not recognized, install Node.js LTS from https://nodejs.org/, restart VS Code, and try again.
+- client – React frontend
+- server – Node.js and Express backend
+- models – MongoDB models
+- routes – API routes
 
-## API routes
-- `GET /api/health` — check server status
-- `GET /api/properties` — list properties; supports `q`, `type`, `maxRent`, `minBeds`, and `sort`
-- `GET /api/properties/:id` — one property
-- `POST /api/properties` — add a listing
-- `POST /api/enquiries` — submit a property enquiry
+## Installation
 
-## Important demo notes
-- Seed property data is sample data, not live verified real-estate inventory.
-- New properties and enquiries are stored in server memory and reset when the server restarts.
-- Favourites are saved in the current browser using localStorage.
-- This starter project does not include user login, owner verification, payment processing, or a permanent database. Add a database such as MySQL/MongoDB before using it for a real service.
-- Images are loaded from Unsplash URLs and require internet access.
+Install dependencies:
+
+```bash
+npm install
+npm run install:all
+```
+
+Configure MongoDB connection in server/.env.
+
+Run the project:
+
+```bash
+npm run dev
+```
+
+Frontend: http://localhost:5173
+
+Backend: http://localhost:5000
+
+## Developer
+
+Rentness – MERN Stack Project
